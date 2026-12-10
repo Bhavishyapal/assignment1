@@ -1,0 +1,30 @@
+header {
+    background-color: lightgray;
+    text-align: center;
+    padding: 10px;
+    display: block;
+}
+
+h2 {
+    display: inline;
+}
+
+nav a {
+    display:inline-block;
+    background-color: lightblue;
+    padding: 5px;
+    margin-right:3px;
+    float: left;
+}
+.menu{
+    clear : both;
+}
+
+.menu a {
+    display:inline-block;
+    background-color: lightgreen;
+    padding: 5px;
+    margin-right:3px;
+    float: left;
+}
+
