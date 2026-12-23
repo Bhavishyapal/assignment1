@@ -1,30 +1,39 @@
-header {
-    background-color: lightgray;
-    text-align: center;
-    padding: 10px;
+header{
     display: block;
+    background-color: gainsboro;
+    text-align: center;
+    margin:5px;
+    
 }
-
-h2 {
-    display: inline;
+h2{
+    display:inline
 }
+body{
+    box-sizing:border-box;
+    height:200px;
+    width: 600px;
+    padding:10px;
+    margin:auto;
+    border:1px solid black;
 
-nav a {
+}
+a{ 
     display:inline-block;
-    background-color: lightblue;
-    padding: 5px;
-    margin-right:3px;
-    float: left;
-}
-.menu{
-    clear : both;
-}
+    text-decoration: none;
+    padding:10px;
+    margin:auto;
 
-.menu a {
-    display:inline-block;
-    background-color: lightgreen;
-    padding: 5px;
-    margin-right:3px;
-    float: left;
+    
 }
-
+.first{
+    float:left;
+    margin:5px
+}
+.second{
+    float:left;
+    margin:5px
+}
+.clear{
+    
+    clear: both;
+}
