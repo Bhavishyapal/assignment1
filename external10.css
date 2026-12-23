@@ -1,101 +1,79 @@
-body {
+* {
     margin: 0;
-    font-family: Arial;
-    background-color: #f4f4f4;
+    padding: 0;
+    box-sizing: border-box;
 }
-
-/* Navigation bar */
 
 .navbar {
     background-color: #222;
     color: white;
-    padding: 15px 25px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 15px 25px;
 }
-
-/* Logo */
 
 .logo {
+    font-size: 24px;
+    
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.actions {
+    display: flex;
+    gap: 20px;
+}
+
+.actions a {
+    color: white;
+    text-decoration: none;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
     font-size: 25px;
-    font-weight: bold;
-    display: block;
+    cursor: pointer;
 }
 
-/* Menu links */
-
-nav a {
-    color: white;
-    text-decoration: none;
-    display: inline-block;
-    margin: 0 10px;
-    padding: 8px;
-}
-
-nav a:hover {
-    background-color: gray;
-}
-
-/* Cart and Login buttons */
-
-.buttons a {
-    color: white;
-    text-decoration: none;
-    display: inline-block;
-    padding: 8px 12px;
-}
-
-.cart {
-    background-color: green;
-}
-
-.login {
-    background-color: #007bff;
-}
-
-/* Offer section */
-
-.offer {
-    background-color: #ddd;
-    padding: 5px 15px;
-    display: block;
-}
-
-.offer span {
-    color: red;
-    display: inline;
-}
-
-/* Main content */
-
-.content {
-    text-align: center;
-    padding: 50px 20px;
-    min-height: 40vh;
-    clear: both;
-}
-
-/* Mobile view */
 
 @media (max-width: 768px) {
 
     .navbar {
+        flex-wrap: wrap;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .menu {
+        display: none;
         flex-direction: column;
+        width: 100%;
+        text-align: center;
         gap: 15px;
+        padding: 20px;
     }
 
-    nav {
+    #menu-toggle:checked ~ .menu {
         display: flex;
-        flex-direction: column;
-        text-align: center;
     }
 
-    nav a {
-        margin: 3px;
-    }
-
-    .buttons {
-        text-align: center;
+    .actions {
+        gap: 10px;
     }
 }
